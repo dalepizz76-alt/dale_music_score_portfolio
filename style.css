@@ -673,7 +673,7 @@ h3 {
   overflow: hidden;
 }
 
-..project-video {
+.project-video {
     width: 100%;
     aspect-ratio: 16 / 9;
     overflow: hidden;
