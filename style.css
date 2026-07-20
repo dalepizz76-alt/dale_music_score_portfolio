@@ -834,3 +834,7 @@ h3 {
     grid-template-columns:1fr;
   }
 }
+html,
+body {
+    background: #090b16;
+}
